@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #111827, #1f2937);
+  min-height: 100vh;
+  color: #f9fafb;
+}
+
+.app {
+  width: 90%;
+  max-width: 1000px;
+  margin: 50px auto;
+}
+
+h1 {
+  text-align: center;
+  font-size: 42px;
+  margin-bottom: 35px;
+}
+
+/* Form */
+
+.movie-form {
+  background-color: #1f2937;
+  padding: 20px;
+  border-radius: 14px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 35px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+.movie-form input,
+.movie-form select {
+  flex: 1;
+  min-width: 170px;
+  padding: 12px;
+  border: 1px solid #4b5563;
+  border-radius: 8px;
+  background-color: #111827;
+  color: white;
+  font-size: 14px;
+}
+
+.movie-form input::placeholder {
+  color: #9ca3af;
+}
+
+.movie-form button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #3b82f6;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.movie-form button:hover {
+  background-color: #2563eb;
+}
+
+/* Movie List */
+
+.movie-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+/* Movie Card */
+
+.movie-card {
+  background-color: #1f2937;
+  padding: 22px;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s;
+}
+
+.movie-card:hover {
+  transform: translateY(-5px);
+}
+
+.movie-card h2 {
+  margin-bottom: 12px;
+  color: #60a5fa;
+}
+
+.movie-card p {
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+.stars {
+  font-size: 24px;
+  letter-spacing: 3px;
+}
+
+/* Remove Button */
+
+.remove-btn {
+  margin-top: 12px;
+  padding: 9px 15px;
+  border: none;
+  border-radius: 7px;
+  background-color: #ef4444;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.remove-btn:hover {
+  background-color: #dc2626;
+}
+
+/* Empty message */
+
+.empty-message {
+  text-align: center;
+  color: #9ca3af;
+  font-size: 18px;
+  grid-column: 1 / -1;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .movie-form {
+    flex-direction: column;
+  }
+
+  .movie-form input,
+  .movie-form select,
+  .movie-form button {
+    width: 100%;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+}
